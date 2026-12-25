@@ -1653,7 +1653,7 @@ MIMEEOF
         cat > "$_THUMB_DIR/clip.thumbnailer" << THUMBEOF
 [Thumbnailer Entry]
 TryExec=$THUMBNAILER_BIN
-Exec=$THUMBNAILER_BIN %i %o
+Exec=$THUMBNAILER_BIN %i %o %s
 MimeType=application/x-clip;
 THUMBEOF
     fi
